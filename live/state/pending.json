@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "decided_on": "2026-11-30",
+    "ticker": "GOOGL",
+    "side": "SELL",
+    "shares": 69,
+    "reason": "Closing position \u2014 RSI 51.1 \u2014 no oversold signal",
+    "signal_value": 51.1
+  }
+]
