@@ -557,5 +557,18 @@
     "reason": "Closing position \u2014 RSI 53.0 \u2014 no oversold signal",
     "signal_value": 53.05,
     "backfilled": false
+  },
+  {
+    "decided_on": "2026-12-04",
+    "filled_on": "2026-12-07",
+    "ticker": "MSFT",
+    "side": "BUY",
+    "shares": 46,
+    "price": 457.3,
+    "gross": 21035.8,
+    "cost": 16.83,
+    "reason": "Opening position \u2014 RSI 27.2 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 27.15,
+    "backfilled": true
   }
 ]
