@@ -570,5 +570,18 @@
     "reason": "Opening position \u2014 RSI 27.2 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
     "signal_value": 27.15,
     "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-08",
+    "filled_on": "2026-12-09",
+    "ticker": "NVDA",
+    "side": "BUY",
+    "shares": 42,
+    "price": 129.96,
+    "gross": 5458.32,
+    "cost": 4.37,
+    "reason": "Topping up to target weight \u2014 RSI 31.5 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 31.52,
+    "backfilled": true
   }
 ]
