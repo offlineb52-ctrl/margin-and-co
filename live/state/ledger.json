@@ -583,5 +583,44 @@
     "reason": "Topping up to target weight \u2014 RSI 31.5 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
     "signal_value": 31.52,
     "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-14",
+    "filled_on": "2026-12-15",
+    "ticker": "CVX",
+    "side": "BUY",
+    "shares": 84,
+    "price": 193.81,
+    "gross": 16280.04,
+    "cost": 13.02,
+    "reason": "Opening position \u2014 RSI 29.0 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 28.96,
+    "backfilled": false
+  },
+  {
+    "decided_on": "2026-12-14",
+    "filled_on": "2026-12-15",
+    "ticker": "JPM",
+    "side": "BUY",
+    "shares": 56,
+    "price": 291.45,
+    "gross": 16321.2,
+    "cost": 13.06,
+    "reason": "Opening position \u2014 RSI 25.4 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 25.4,
+    "backfilled": false
+  },
+  {
+    "decided_on": "2026-12-14",
+    "filled_on": "2026-12-15",
+    "ticker": "XOM",
+    "side": "BUY",
+    "shares": 52,
+    "price": 148.485,
+    "gross": 7721.22,
+    "cost": 6.18,
+    "reason": "Opening position \u2014 RSI 29.4 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 29.4,
+    "backfilled": false
   }
 ]

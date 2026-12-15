@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "decided_on": "2026-12-15",
+    "ticker": "XOM",
+    "side": "BUY",
+    "shares": 59,
+    "reason": "Topping up to target weight \u2014 RSI 26.8 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 26.83
+  }
+]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-12",
+  "generated": "2026-12-15",
   "strategy": {
     "name": "RSI(14) mean reversion, long only",
     "rationale": "Across 763 S&P 500 and FTSE 350 companies, RSI was the only one of the four indicators to post a positive out-of-sample Sharpe ratio after costs (0.48). The other three are trend-following, and all three went negative net of what it cost to trade them. RSI still lost to buy & hold, which is why this portfolio publishes both side by side. It is being traded live because a rule that survived one honest test deserves a second one that cannot be re-run.",
@@ -42,25 +42,39 @@
     "inception": "2026-02-20",
     "currency": "USD",
     "starting_capital": 100000.0,
-    "sessions": 205,
-    "last_mark": "2026-12-11"
+    "sessions": 207,
+    "last_mark": "2026-12-15"
   },
   "performance": {
-    "nav": 101303.61,
-    "cash": 40375.71,
-    "market_value": 60927.9,
-    "total_return": 0.013,
-    "benchmark_nav": 108367.81,
-    "benchmark_return": 0.0837,
-    "excess_return": -0.0706,
+    "nav": 99324.83,
+    "cash": 20.99,
+    "market_value": 99303.85,
+    "total_return": -0.0068,
+    "benchmark_nav": 106703.57,
+    "benchmark_return": 0.067,
+    "excess_return": -0.0738,
     "max_drawdown": -0.1236,
-    "avg_invested": 0.3538,
-    "current_invested": 0.6014,
-    "total_costs_paid": 721.77,
+    "avg_invested": 0.3581,
+    "current_invested": 0.9998,
+    "total_costs_paid": 754.03,
     "closed_trades": 20,
     "win_rate": 0.75
   },
   "positions": [
+    {
+      "ticker": "CVX",
+      "shares": 84,
+      "cost_basis": 193.81,
+      "opened_on": "2026-12-15",
+      "value_at_cost": 16280.04
+    },
+    {
+      "ticker": "JPM",
+      "shares": 56,
+      "cost_basis": 291.45,
+      "opened_on": "2026-12-15",
+      "value_at_cost": 16321.2
+    },
     {
       "ticker": "MSFT",
       "shares": 46,
@@ -81,9 +95,25 @@
       "cost_basis": 351.13,
       "opened_on": "2026-11-19",
       "value_at_cost": 20716.67
+    },
+    {
+      "ticker": "XOM",
+      "shares": 52,
+      "cost_basis": 148.49,
+      "opened_on": "2026-12-15",
+      "value_at_cost": 7721.22
     }
   ],
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "decided_on": "2026-12-15",
+      "ticker": "XOM",
+      "side": "BUY",
+      "shares": 59,
+      "reason": "Topping up to target weight \u2014 RSI 26.8 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+      "signal_value": 26.83
+    }
+  ],
   "closed_trades_list": [
     {
       "ticker": "CSCO",
@@ -367,6 +397,45 @@
     }
   ],
   "fills": [
+    {
+      "decided_on": "2026-12-14",
+      "filled_on": "2026-12-15",
+      "ticker": "XOM",
+      "side": "BUY",
+      "shares": 52,
+      "price": 148.485,
+      "gross": 7721.22,
+      "cost": 6.18,
+      "reason": "Opening position \u2014 RSI 29.4 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+      "signal_value": 29.4,
+      "backfilled": false
+    },
+    {
+      "decided_on": "2026-12-14",
+      "filled_on": "2026-12-15",
+      "ticker": "JPM",
+      "side": "BUY",
+      "shares": 56,
+      "price": 291.45,
+      "gross": 16321.2,
+      "cost": 13.06,
+      "reason": "Opening position \u2014 RSI 25.4 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+      "signal_value": 25.4,
+      "backfilled": false
+    },
+    {
+      "decided_on": "2026-12-14",
+      "filled_on": "2026-12-15",
+      "ticker": "CVX",
+      "side": "BUY",
+      "shares": 84,
+      "price": 193.81,
+      "gross": 16280.04,
+      "cost": 13.02,
+      "reason": "Opening position \u2014 RSI 29.0 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+      "signal_value": 28.96,
+      "backfilled": false
+    },
     {
       "decided_on": "2026-12-08",
       "filled_on": "2026-12-09",
@@ -957,14 +1026,14 @@
     {
       "date": "2026-02-20",
       "nav": 100000.0,
-      "benchmark": 100683.53,
+      "benchmark": 100683.45,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-02-23",
       "nav": 98736.73,
-      "benchmark": 100278.79,
+      "benchmark": 100278.81,
       "invested": 0.5861,
       "backfilled": true
     },
@@ -978,1418 +1047,1432 @@
     {
       "date": "2026-02-25",
       "nav": 100176.75,
-      "benchmark": 101199.55,
+      "benchmark": 101199.47,
       "invested": 0.592,
       "backfilled": true
     },
     {
       "date": "2026-02-26",
       "nav": 100141.6,
-      "benchmark": 100696.9,
+      "benchmark": 100696.81,
       "invested": 0.5919,
       "backfilled": true
     },
     {
       "date": "2026-02-27",
       "nav": 100342.01,
-      "benchmark": 101392.85,
+      "benchmark": 101392.8,
       "invested": 0.5927,
       "backfilled": true
     },
     {
       "date": "2026-03-02",
       "nav": 100591.4,
-      "benchmark": 101083.48,
+      "benchmark": 101083.41,
       "invested": 0.5937,
       "backfilled": true
     },
     {
       "date": "2026-03-03",
       "nav": 100471.48,
-      "benchmark": 100578.31,
+      "benchmark": 100578.23,
       "invested": 0.3976,
       "backfilled": true
     },
     {
       "date": "2026-03-04",
       "nav": 101303.28,
-      "benchmark": 100765.39,
+      "benchmark": 100765.24,
       "invested": 0.4025,
       "backfilled": true
     },
     {
       "date": "2026-03-05",
       "nav": 101479.96,
-      "benchmark": 99822.48,
+      "benchmark": 99822.38,
       "invested": 0.2015,
       "backfilled": true
     },
     {
       "date": "2026-03-06",
       "nav": 101394.31,
-      "benchmark": 99176.25,
+      "benchmark": 99176.22,
       "invested": 0.2009,
       "backfilled": true
     },
     {
       "date": "2026-03-09",
       "nav": 101416.72,
-      "benchmark": 99559.99,
+      "benchmark": 99559.95,
       "invested": 0.201,
       "backfilled": true
     },
     {
       "date": "2026-03-10",
       "nav": 101234.95,
-      "benchmark": 99539.69,
+      "benchmark": 99539.61,
       "invested": 0.1996,
       "backfilled": true
     },
     {
       "date": "2026-03-11",
       "nav": 101191.13,
-      "benchmark": 99440.61,
+      "benchmark": 99440.53,
       "invested": 0.1992,
       "backfilled": true
     },
     {
       "date": "2026-03-12",
       "nav": 101040.74,
-      "benchmark": 98729.17,
+      "benchmark": 98729.18,
       "invested": 0.1981,
       "backfilled": true
     },
     {
       "date": "2026-03-13",
       "nav": 100551.82,
-      "benchmark": 98608.0,
+      "benchmark": 98608.14,
       "invested": 0.3967,
       "backfilled": true
     },
     {
       "date": "2026-03-16",
       "nav": 100982.35,
-      "benchmark": 99293.49,
+      "benchmark": 99293.55,
       "invested": 0.3993,
       "backfilled": true
     },
     {
       "date": "2026-03-17",
       "nav": 100886.97,
-      "benchmark": 99286.68,
+      "benchmark": 99286.77,
       "invested": 0.3987,
       "backfilled": true
     },
     {
       "date": "2026-03-18",
       "nav": 99882.2,
-      "benchmark": 97690.65,
+      "benchmark": 97690.78,
       "invested": 0.3926,
       "backfilled": true
     },
     {
       "date": "2026-03-19",
       "nav": 99582.27,
-      "benchmark": 97304.57,
+      "benchmark": 97304.74,
       "invested": 0.3908,
       "backfilled": true
     },
     {
       "date": "2026-03-20",
       "nav": 98781.95,
-      "benchmark": 96323.46,
+      "benchmark": 96323.7,
       "invested": 0.3859,
       "backfilled": true
     },
     {
       "date": "2026-03-23",
       "nav": 99442.69,
-      "benchmark": 97089.04,
+      "benchmark": 97089.23,
       "invested": 0.39,
       "backfilled": true
     },
     {
       "date": "2026-03-24",
       "nav": 98932.35,
-      "benchmark": 97025.53,
+      "benchmark": 97025.78,
       "invested": 0.3868,
       "backfilled": true
     },
     {
       "date": "2026-03-25",
       "nav": 99040.43,
-      "benchmark": 97536.76,
+      "benchmark": 97536.99,
       "invested": 0.787,
       "backfilled": true
     },
     {
       "date": "2026-03-26",
       "nav": 98162.0,
-      "benchmark": 96539.45,
+      "benchmark": 96539.94,
       "invested": 0.7851,
       "backfilled": true
     },
     {
       "date": "2026-03-27",
       "nav": 96831.01,
-      "benchmark": 95570.43,
+      "benchmark": 95571.04,
       "invested": 0.9984,
       "backfilled": true
     },
     {
       "date": "2026-03-30",
       "nav": 97541.81,
-      "benchmark": 95937.01,
+      "benchmark": 95937.56,
       "invested": 0.9985,
       "backfilled": true
     },
     {
       "date": "2026-03-31",
       "nav": 99662.53,
-      "benchmark": 97424.34,
+      "benchmark": 97424.7,
       "invested": 0.9985,
       "backfilled": true
     },
     {
       "date": "2026-04-01",
       "nav": 100025.47,
-      "benchmark": 97192.5,
+      "benchmark": 97192.82,
       "invested": 0.9985,
       "backfilled": true
     },
     {
       "date": "2026-04-02",
       "nav": 99476.77,
-      "benchmark": 97508.66,
+      "benchmark": 97509.01,
       "invested": 0.9985,
       "backfilled": true
     },
     {
       "date": "2026-04-06",
       "nav": 100096.79,
-      "benchmark": 98141.99,
+      "benchmark": 98142.34,
       "invested": 0.9985,
       "backfilled": true
     },
     {
       "date": "2026-04-07",
       "nav": 99299.05,
-      "benchmark": 98079.31,
+      "benchmark": 98079.66,
       "invested": 0.966,
       "backfilled": true
     },
     {
       "date": "2026-04-08",
       "nav": 102339.5,
-      "benchmark": 99717.8,
+      "benchmark": 99717.94,
       "invested": 0.967,
       "backfilled": true
     },
     {
       "date": "2026-04-09",
       "nav": 103361.84,
-      "benchmark": 100468.45,
+      "benchmark": 100468.5,
       "invested": 0.7615,
       "backfilled": true
     },
     {
       "date": "2026-04-10",
       "nav": 102870.09,
-      "benchmark": 99867.01,
+      "benchmark": 99867.06,
       "invested": 0.5631,
       "backfilled": true
     },
     {
       "date": "2026-04-13",
       "nav": 103250.06,
-      "benchmark": 100230.08,
+      "benchmark": 100230.11,
       "invested": 0.5647,
       "backfilled": true
     },
     {
       "date": "2026-04-14",
       "nav": 103439.74,
-      "benchmark": 100924.51,
+      "benchmark": 100924.38,
       "invested": 0.3789,
       "backfilled": true
     },
     {
       "date": "2026-04-15",
       "nav": 103495.06,
-      "benchmark": 101278.5,
+      "benchmark": 101278.33,
       "invested": 0.3792,
       "backfilled": true
     },
     {
       "date": "2026-04-16",
       "nav": 103502.32,
-      "benchmark": 101782.02,
+      "benchmark": 101781.82,
       "invested": 0.3792,
       "backfilled": true
     },
     {
       "date": "2026-04-17",
       "nav": 104308.89,
-      "benchmark": 102729.23,
+      "benchmark": 102728.97,
       "invested": 0.384,
       "backfilled": true
     },
     {
       "date": "2026-04-20",
       "nav": 104207.12,
-      "benchmark": 102424.82,
+      "benchmark": 102424.65,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-04-21",
       "nav": 104207.12,
-      "benchmark": 102398.88,
+      "benchmark": 102398.72,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-04-22",
       "nav": 104183.25,
-      "benchmark": 103085.76,
+      "benchmark": 103085.57,
       "invested": 0.1985,
       "backfilled": true
     },
     {
       "date": "2026-04-23",
       "nav": 104599.46,
-      "benchmark": 103157.87,
+      "benchmark": 103157.77,
       "invested": 0.2017,
       "backfilled": true
     },
     {
       "date": "2026-04-24",
       "nav": 104311.32,
-      "benchmark": 103590.52,
+      "benchmark": 103590.33,
       "invested": 0.1995,
       "backfilled": true
     },
     {
       "date": "2026-04-27",
       "nav": 104113.73,
-      "benchmark": 103278.04,
+      "benchmark": 103277.83,
       "invested": 0.198,
       "backfilled": true
     },
     {
       "date": "2026-04-28",
       "nav": 104337.84,
-      "benchmark": 103774.78,
+      "benchmark": 103774.61,
       "invested": 0.1997,
       "backfilled": true
     },
     {
       "date": "2026-04-29",
       "nav": 104297.6,
-      "benchmark": 104326.67,
+      "benchmark": 104326.51,
       "invested": 0.1994,
       "backfilled": true
     },
     {
       "date": "2026-04-30",
       "nav": 104526.28,
-      "benchmark": 104747.51,
+      "benchmark": 104747.65,
       "invested": 0.2011,
       "backfilled": true
     },
     {
       "date": "2026-05-01",
       "nav": 104282.96,
-      "benchmark": 104591.46,
+      "benchmark": 104591.63,
       "invested": 0.1993,
       "backfilled": true
     },
     {
       "date": "2026-05-04",
       "nav": 104009.45,
-      "benchmark": 104128.0,
+      "benchmark": 104128.15,
       "invested": 0.1972,
       "backfilled": true
     },
     {
       "date": "2026-05-05",
       "nav": 104132.94,
-      "benchmark": 104459.79,
+      "benchmark": 104459.97,
       "invested": 0.1981,
       "backfilled": true
     },
     {
       "date": "2026-05-06",
       "nav": 104047.87,
-      "benchmark": 104724.41,
+      "benchmark": 104724.55,
       "invested": 0.1975,
       "backfilled": true
     },
     {
       "date": "2026-05-07",
       "nav": 103854.86,
-      "benchmark": 104603.16,
+      "benchmark": 104603.28,
       "invested": 0.196,
       "backfilled": true
     },
     {
       "date": "2026-05-08",
       "nav": 103746.01,
-      "benchmark": 104791.07,
+      "benchmark": 104791.23,
       "invested": 0.1951,
       "backfilled": true
     },
     {
       "date": "2026-05-11",
       "nav": 103648.0,
-      "benchmark": 104519.37,
+      "benchmark": 104519.58,
       "invested": 0.3928,
       "backfilled": true
     },
     {
       "date": "2026-05-12",
       "nav": 103924.75,
-      "benchmark": 105334.69,
+      "benchmark": 105334.88,
       "invested": 0.3944,
       "backfilled": true
     },
     {
       "date": "2026-05-13",
       "nav": 104552.3,
-      "benchmark": 106081.66,
+      "benchmark": 106081.78,
       "invested": 0.398,
       "backfilled": true
     },
     {
       "date": "2026-05-14",
       "nav": 104534.07,
-      "benchmark": 107318.28,
+      "benchmark": 107318.39,
       "invested": 0.196,
       "backfilled": true
     },
     {
       "date": "2026-05-15",
       "nav": 104639.85,
-      "benchmark": 107331.24,
+      "benchmark": 107331.37,
       "invested": 0.1968,
       "backfilled": true
     },
     {
       "date": "2026-05-18",
       "nav": 105092.78,
-      "benchmark": 108007.21,
+      "benchmark": 108007.36,
       "invested": 0.2002,
       "backfilled": true
     },
     {
       "date": "2026-05-19",
       "nav": 104968.37,
-      "benchmark": 107541.79,
+      "benchmark": 107541.99,
       "invested": 0.1993,
       "backfilled": true
     },
     {
       "date": "2026-05-20",
       "nav": 104928.89,
-      "benchmark": 107311.54,
+      "benchmark": 107311.72,
       "invested": 0.199,
       "backfilled": true
     },
     {
       "date": "2026-05-21",
       "nav": 105220.16,
-      "benchmark": 107184.96,
+      "benchmark": 107185.13,
       "invested": 0.2012,
       "backfilled": true
     },
     {
       "date": "2026-05-22",
       "nav": 105077.88,
-      "benchmark": 107264.51,
+      "benchmark": 107264.67,
       "invested": 0.2001,
       "backfilled": true
     },
     {
       "date": "2026-05-26",
       "nav": 104853.65,
-      "benchmark": 106015.56,
+      "benchmark": 106015.71,
       "invested": 0.1984,
       "backfilled": true
     },
     {
       "date": "2026-05-27",
       "nav": 104977.31,
-      "benchmark": 106680.64,
+      "benchmark": 106680.66,
       "invested": 0.1993,
       "backfilled": true
     },
     {
       "date": "2026-05-28",
       "nav": 104757.55,
-      "benchmark": 106607.84,
+      "benchmark": 106607.86,
       "invested": 0.1977,
       "backfilled": true
     },
     {
       "date": "2026-05-29",
       "nav": 104849.18,
-      "benchmark": 105926.52,
+      "benchmark": 105926.55,
       "invested": 0.1984,
       "backfilled": true
     },
     {
       "date": "2026-06-01",
       "nav": 104578.95,
-      "benchmark": 105481.63,
+      "benchmark": 105481.83,
       "invested": 0.3946,
       "backfilled": true
     },
     {
       "date": "2026-06-02",
       "nav": 104459.12,
-      "benchmark": 105470.76,
+      "benchmark": 105470.98,
       "invested": 0.3939,
       "backfilled": true
     },
     {
       "date": "2026-06-03",
       "nav": 104920.45,
-      "benchmark": 105132.22,
+      "benchmark": 105132.31,
       "invested": 0.3965,
       "backfilled": true
     },
     {
       "date": "2026-06-04",
       "nav": 105031.18,
-      "benchmark": 106421.1,
+      "benchmark": 106421.16,
       "invested": 0.3972,
       "backfilled": true
     },
     {
       "date": "2026-06-05",
       "nav": 105771.03,
-      "benchmark": 105506.95,
+      "benchmark": 105507.2,
       "invested": 0.4014,
       "backfilled": true
     },
     {
       "date": "2026-06-08",
       "nav": 105788.07,
-      "benchmark": 105504.06,
+      "benchmark": 105504.35,
       "invested": 0.4015,
       "backfilled": true
     },
     {
       "date": "2026-06-09",
       "nav": 105951.78,
-      "benchmark": 105515.82,
+      "benchmark": 105516.11,
       "invested": 0.4024,
       "backfilled": true
     },
     {
       "date": "2026-06-10",
       "nav": 106398.74,
-      "benchmark": 105091.72,
+      "benchmark": 105092.08,
       "invested": 0.2047,
       "backfilled": true
     },
     {
       "date": "2026-06-11",
       "nav": 106382.49,
-      "benchmark": 105196.33,
+      "benchmark": 105196.71,
       "invested": 0.2045,
       "backfilled": true
     },
     {
       "date": "2026-06-12",
       "nav": 106479.99,
-      "benchmark": 105488.95,
+      "benchmark": 105489.34,
       "invested": 0.2053,
       "backfilled": true
     },
     {
       "date": "2026-06-15",
       "nav": 106440.27,
-      "benchmark": 105975.31,
+      "benchmark": 105975.55,
       "invested": 0.205,
       "backfilled": true
     },
     {
       "date": "2026-06-16",
       "nav": 106478.19,
-      "benchmark": 106363.24,
+      "benchmark": 106363.44,
       "invested": 0.2052,
       "backfilled": true
     },
     {
       "date": "2026-06-17",
       "nav": 105954.54,
-      "benchmark": 104439.44,
+      "benchmark": 104439.82,
       "invested": 0.2013,
       "backfilled": true
     },
     {
       "date": "2026-06-18",
       "nav": 105783.0,
-      "benchmark": 104489.93,
+      "benchmark": 104490.25,
       "invested": 0.2,
       "backfilled": true
     },
     {
       "date": "2026-06-22",
       "nav": 105783.0,
-      "benchmark": 103697.1,
+      "benchmark": 103697.5,
       "invested": 0.2,
       "backfilled": true
     },
     {
       "date": "2026-06-23",
       "nav": 106187.47,
-      "benchmark": 104079.27,
+      "benchmark": 104079.68,
       "invested": 0.2031,
       "backfilled": true
     },
     {
       "date": "2026-06-24",
       "nav": 106111.64,
-      "benchmark": 103940.01,
+      "benchmark": 103940.44,
       "invested": 0.2025,
       "backfilled": true
     },
     {
       "date": "2026-06-25",
       "nav": 105530.21,
-      "benchmark": 102759.46,
+      "benchmark": 102759.98,
       "invested": 0.1981,
       "backfilled": true
     },
     {
       "date": "2026-06-26",
       "nav": 106428.75,
-      "benchmark": 103549.48,
+      "benchmark": 103549.95,
       "invested": 0.4027,
       "backfilled": true
     },
     {
       "date": "2026-06-29",
       "nav": 105972.82,
-      "benchmark": 104054.86,
+      "benchmark": 104055.26,
       "invested": 0.4001,
       "backfilled": true
     },
     {
       "date": "2026-06-30",
       "nav": 105992.92,
-      "benchmark": 103887.95,
+      "benchmark": 103888.36,
       "invested": 0.4002,
       "backfilled": true
     },
     {
       "date": "2026-07-01",
       "nav": 105953.8,
-      "benchmark": 104841.77,
+      "benchmark": 104841.91,
       "invested": 0.599,
       "backfilled": true
     },
     {
       "date": "2026-07-02",
       "nav": 107313.69,
-      "benchmark": 105989.99,
+      "benchmark": 105990.29,
       "invested": 0.6041,
       "backfilled": true
     },
     {
       "date": "2026-07-06",
       "nav": 106737.31,
-      "benchmark": 105833.38,
+      "benchmark": 105833.58,
       "invested": 0.602,
       "backfilled": true
     },
     {
       "date": "2026-07-07",
       "nav": 107777.47,
-      "benchmark": 106701.92,
+      "benchmark": 106702.04,
       "invested": 0.6058,
       "backfilled": true
     },
     {
       "date": "2026-07-08",
       "nav": 107985.92,
-      "benchmark": 106148.05,
+      "benchmark": 106148.24,
       "invested": 0.6066,
       "backfilled": true
     },
     {
       "date": "2026-07-09",
       "nav": 107639.75,
-      "benchmark": 106168.44,
+      "benchmark": 106168.48,
       "invested": 0.6053,
       "backfilled": true
     },
     {
       "date": "2026-07-10",
       "nav": 108289.01,
-      "benchmark": 106894.61,
+      "benchmark": 106894.45,
       "invested": 0.6077,
       "backfilled": true
     },
     {
       "date": "2026-07-13",
       "nav": 109536.49,
-      "benchmark": 107191.92,
+      "benchmark": 107191.82,
       "invested": 0.6121,
       "backfilled": true
     },
     {
       "date": "2026-07-14",
       "nav": 108893.95,
-      "benchmark": 106916.95,
+      "benchmark": 106916.84,
       "invested": 0.1885,
       "backfilled": true
     },
     {
       "date": "2026-07-15",
       "nav": 108682.69,
-      "benchmark": 107184.81,
+      "benchmark": 107184.58,
       "invested": 0.187,
       "backfilled": true
     },
     {
       "date": "2026-07-16",
       "nav": 109119.66,
-      "benchmark": 107762.03,
+      "benchmark": 107761.89,
       "invested": 0.1902,
       "backfilled": true
     },
     {
       "date": "2026-07-17",
       "nav": 108991.46,
-      "benchmark": 106924.77,
+      "benchmark": 106924.73,
       "invested": 0.1893,
       "backfilled": true
     },
     {
       "date": "2026-07-20",
       "nav": 108623.1,
-      "benchmark": 106677.87,
+      "benchmark": 106677.83,
       "invested": 0.1865,
       "backfilled": true
     },
     {
       "date": "2026-07-21",
       "nav": 108296.27,
-      "benchmark": 106919.44,
+      "benchmark": 106919.41,
       "invested": 0.1841,
       "backfilled": true
     },
     {
       "date": "2026-07-22",
       "nav": 108104.87,
-      "benchmark": 106834.03,
+      "benchmark": 106834.09,
       "invested": 0.1826,
       "backfilled": true
     },
     {
       "date": "2026-07-23",
       "nav": 107936.95,
-      "benchmark": 105556.73,
+      "benchmark": 105556.91,
       "invested": 0.1813,
       "backfilled": true
     },
     {
       "date": "2026-07-24",
       "nav": 108130.15,
-      "benchmark": 106290.02,
+      "benchmark": 106290.25,
       "invested": 0.1828,
       "backfilled": true
     },
     {
       "date": "2026-07-27",
       "nav": 108540.04,
-      "benchmark": 106789.64,
+      "benchmark": 106789.88,
       "invested": 0.1859,
       "backfilled": true
     },
     {
       "date": "2026-07-28",
       "nav": 108785.61,
-      "benchmark": 107872.64,
+      "benchmark": 107872.88,
       "invested": 0.1877,
       "backfilled": true
     },
     {
       "date": "2026-07-29",
       "nav": 108987.85,
-      "benchmark": 107181.91,
+      "benchmark": 107182.2,
       "invested": 0.1892,
       "backfilled": true
     },
     {
       "date": "2026-07-30",
       "nav": 108500.44,
-      "benchmark": 107220.81,
+      "benchmark": 107221.34,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-07-31",
       "nav": 108500.44,
-      "benchmark": 108493.01,
+      "benchmark": 108493.44,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-03",
       "nav": 108500.44,
-      "benchmark": 109478.9,
+      "benchmark": 109479.16,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-04",
       "nav": 108500.44,
-      "benchmark": 110179.58,
+      "benchmark": 110179.85,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-05",
       "nav": 108500.44,
-      "benchmark": 110056.24,
+      "benchmark": 110056.51,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-06",
       "nav": 108500.44,
-      "benchmark": 110118.9,
+      "benchmark": 110119.16,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-07",
       "nav": 108500.44,
-      "benchmark": 110212.54,
+      "benchmark": 110212.79,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-10",
       "nav": 108500.44,
-      "benchmark": 110750.14,
+      "benchmark": 110750.38,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-11",
       "nav": 108500.44,
-      "benchmark": 110151.34,
+      "benchmark": 110151.56,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-12",
       "nav": 108500.44,
-      "benchmark": 110167.61,
+      "benchmark": 110167.94,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-13",
       "nav": 108500.44,
-      "benchmark": 109799.53,
+      "benchmark": 109799.77,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-14",
       "nav": 108500.44,
-      "benchmark": 109653.87,
+      "benchmark": 109654.12,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-17",
       "nav": 108500.44,
-      "benchmark": 108946.96,
+      "benchmark": 108947.33,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-18",
       "nav": 108500.44,
-      "benchmark": 109360.2,
+      "benchmark": 109360.71,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-19",
       "nav": 108500.44,
-      "benchmark": 109715.71,
+      "benchmark": 109716.2,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-20",
       "nav": 108500.44,
-      "benchmark": 108393.23,
+      "benchmark": 108393.73,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-08-21",
       "nav": 108485.19,
-      "benchmark": 108904.84,
+      "benchmark": 108905.31,
       "invested": 0.1998,
       "backfilled": true
     },
     {
       "date": "2026-08-24",
       "nav": 109068.3,
-      "benchmark": 109737.98,
+      "benchmark": 109738.41,
       "invested": 0.2041,
       "backfilled": false
     },
     {
       "date": "2026-08-25",
       "nav": 108836.31,
-      "benchmark": 109525.0,
+      "benchmark": 109525.37,
       "invested": 0.2024,
       "backfilled": false
     },
     {
       "date": "2026-08-26",
       "nav": 108618.95,
-      "benchmark": 109287.55,
+      "benchmark": 109287.88,
       "invested": 0.2008,
       "backfilled": true
     },
     {
       "date": "2026-08-27",
       "nav": 108261.56,
-      "benchmark": 108815.52,
+      "benchmark": 108815.88,
       "invested": 0.1981,
       "backfilled": true
     },
     {
       "date": "2026-08-28",
       "nav": 108357.7,
-      "benchmark": 109410.96,
+      "benchmark": 109411.28,
       "invested": 0.1988,
       "backfilled": true
     },
     {
       "date": "2026-08-31",
       "nav": 108729.72,
-      "benchmark": 109147.44,
+      "benchmark": 109147.8,
       "invested": 0.2016,
       "backfilled": true
     },
     {
       "date": "2026-09-01",
       "nav": 108949.17,
-      "benchmark": 109193.61,
+      "benchmark": 109193.93,
       "invested": 0.2032,
       "backfilled": true
     },
     {
       "date": "2026-09-02",
       "nav": 108984.7,
-      "benchmark": 109702.19,
+      "benchmark": 109702.43,
       "invested": 0.2034,
       "backfilled": true
     },
     {
       "date": "2026-09-03",
       "nav": 109471.67,
-      "benchmark": 110466.88,
+      "benchmark": 110467.03,
       "invested": 0.207,
       "backfilled": true
     },
     {
       "date": "2026-09-04",
       "nav": 109204.15,
-      "benchmark": 109637.31,
+      "benchmark": 109637.42,
       "invested": 0.205,
       "backfilled": true
     },
     {
       "date": "2026-09-08",
       "nav": 108976.34,
-      "benchmark": 108999.95,
+      "benchmark": 109000.08,
       "invested": 0.2034,
       "backfilled": true
     },
     {
       "date": "2026-09-09",
       "nav": 108930.36,
-      "benchmark": 108699.82,
+      "benchmark": 108699.74,
       "invested": 0.2031,
       "backfilled": true
     },
     {
       "date": "2026-09-10",
       "nav": 108909.46,
-      "benchmark": 108461.03,
+      "benchmark": 108461.0,
       "invested": 0.2029,
       "backfilled": true
     },
     {
       "date": "2026-09-11",
       "nav": 109206.24,
-      "benchmark": 109315.04,
+      "benchmark": 109314.99,
       "invested": 0.2051,
       "backfilled": true
     },
     {
       "date": "2026-09-14",
       "nav": 109609.61,
-      "benchmark": 109710.67,
+      "benchmark": 109710.52,
       "invested": 0.208,
       "backfilled": true
     },
     {
       "date": "2026-09-15",
       "nav": 109493.22,
-      "benchmark": 109389.76,
+      "benchmark": 109389.59,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-09-16",
       "nav": 109493.22,
-      "benchmark": 108412.93,
+      "benchmark": 108412.75,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-09-17",
       "nav": 109493.22,
-      "benchmark": 109177.73,
+      "benchmark": 109177.49,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-09-18",
       "nav": 109493.22,
-      "benchmark": 108905.35,
+      "benchmark": 108905.21,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-09-21",
       "nav": 109170.74,
-      "benchmark": 109693.91,
+      "benchmark": 109693.36,
       "invested": 0.3982,
       "backfilled": true
     },
     {
       "date": "2026-09-22",
       "nav": 109458.22,
-      "benchmark": 109258.83,
+      "benchmark": 109258.3,
       "invested": 0.3997,
       "backfilled": true
     },
     {
       "date": "2026-09-23",
       "nav": 109234.82,
-      "benchmark": 108603.55,
+      "benchmark": 108602.98,
       "invested": 0.3985,
       "backfilled": true
     },
     {
       "date": "2026-09-24",
       "nav": 108301.03,
-      "benchmark": 108758.91,
+      "benchmark": 108758.17,
       "invested": 0.5949,
       "backfilled": true
     },
     {
       "date": "2026-09-25",
       "nav": 108408.81,
-      "benchmark": 109100.59,
+      "benchmark": 109099.98,
       "invested": 0.5953,
       "backfilled": true
     },
     {
       "date": "2026-09-28",
       "nav": 107881.44,
-      "benchmark": 108754.33,
+      "benchmark": 108753.92,
       "invested": 0.5933,
       "backfilled": true
     },
     {
       "date": "2026-09-29",
       "nav": 107812.89,
-      "benchmark": 108289.01,
+      "benchmark": 108288.48,
       "invested": 0.5931,
       "backfilled": true
     },
     {
       "date": "2026-09-30",
       "nav": 106946.14,
-      "benchmark": 107701.46,
+      "benchmark": 107700.99,
       "invested": 0.5898,
       "backfilled": true
     },
     {
       "date": "2026-10-01",
       "nav": 106690.78,
-      "benchmark": 107627.74,
+      "benchmark": 107627.27,
       "invested": 0.5888,
       "backfilled": true
     },
     {
       "date": "2026-10-02",
       "nav": 106773.43,
-      "benchmark": 108353.63,
+      "benchmark": 108353.15,
       "invested": 0.5891,
       "backfilled": true
     },
     {
       "date": "2026-10-05",
       "nav": 106713.66,
-      "benchmark": 109041.57,
+      "benchmark": 109041.01,
       "invested": 0.5889,
       "backfilled": true
     },
     {
       "date": "2026-10-06",
       "nav": 107110.31,
-      "benchmark": 109889.43,
+      "benchmark": 109888.89,
       "invested": 0.7899,
       "backfilled": true
     },
     {
       "date": "2026-10-07",
       "nav": 106875.92,
-      "benchmark": 109796.7,
+      "benchmark": 109796.26,
       "invested": 0.7894,
       "backfilled": true
     },
     {
       "date": "2026-10-08",
       "nav": 108740.84,
-      "benchmark": 110221.25,
+      "benchmark": 110220.81,
       "invested": 0.793,
       "backfilled": true
     },
     {
       "date": "2026-10-09",
       "nav": 108262.06,
-      "benchmark": 111082.75,
+      "benchmark": 111082.32,
       "invested": 0.7921,
       "backfilled": true
     },
     {
       "date": "2026-10-12",
       "nav": 108603.16,
-      "benchmark": 111709.52,
+      "benchmark": 111708.96,
       "invested": 0.7927,
       "backfilled": true
     },
     {
       "date": "2026-10-13",
       "nav": 108175.39,
-      "benchmark": 111815.92,
+      "benchmark": 111815.26,
       "invested": 0.5944,
       "backfilled": true
     },
     {
       "date": "2026-10-14",
       "nav": 108849.92,
-      "benchmark": 112305.45,
+      "benchmark": 112304.92,
       "invested": 0.5969,
       "backfilled": true
     },
     {
       "date": "2026-10-15",
       "nav": 110010.98,
-      "benchmark": 112477.05,
+      "benchmark": 112476.53,
       "invested": 0.6012,
       "backfilled": true
     },
     {
       "date": "2026-10-16",
       "nav": 110765.96,
-      "benchmark": 112462.9,
+      "benchmark": 112462.52,
       "invested": 0.1994,
       "backfilled": true
     },
     {
       "date": "2026-10-19",
       "nav": 110645.89,
-      "benchmark": 112784.31,
+      "benchmark": 112783.95,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-20",
       "nav": 110645.89,
-      "benchmark": 113141.19,
+      "benchmark": 113140.89,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-21",
       "nav": 110645.89,
-      "benchmark": 113220.24,
+      "benchmark": 113219.93,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-22",
       "nav": 110645.89,
-      "benchmark": 113481.35,
+      "benchmark": 113481.29,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-23",
       "nav": 110645.89,
-      "benchmark": 112731.37,
+      "benchmark": 112731.34,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-26",
       "nav": 110645.89,
-      "benchmark": 112941.47,
+      "benchmark": 112941.51,
       "invested": 0.0,
       "backfilled": true
     },
     {
       "date": "2026-10-27",
       "nav": 110875.41,
-      "benchmark": 112665.3,
+      "benchmark": 112665.4,
       "invested": 0.1995,
       "backfilled": true
     },
     {
       "date": "2026-10-28",
       "nav": 111172.8,
-      "benchmark": 112549.92,
+      "benchmark": 112550.06,
       "invested": 0.2016,
       "backfilled": true
     },
     {
       "date": "2026-10-29",
       "nav": 108338.97,
-      "benchmark": 112710.59,
+      "benchmark": 112710.66,
       "invested": 0.1808,
       "backfilled": true
     },
     {
       "date": "2026-10-30",
       "nav": 108064.35,
-      "benchmark": 112306.3,
+      "benchmark": 112306.43,
       "invested": 0.1787,
       "backfilled": true
     },
     {
       "date": "2026-11-02",
       "nav": 108005.7,
-      "benchmark": 112268.51,
+      "benchmark": 112268.68,
       "invested": 0.1782,
       "backfilled": true
     },
     {
       "date": "2026-11-03",
       "nav": 108077.46,
-      "benchmark": 111918.97,
+      "benchmark": 111919.06,
       "invested": 0.1788,
       "backfilled": true
     },
     {
       "date": "2026-11-04",
       "nav": 108691.56,
-      "benchmark": 114607.86,
+      "benchmark": 114607.91,
       "invested": 0.1834,
       "backfilled": true
     },
     {
       "date": "2026-11-05",
       "nav": 108252.72,
-      "benchmark": 111801.65,
+      "benchmark": 111801.83,
       "invested": 0.1801,
       "backfilled": true
     },
     {
       "date": "2026-11-06",
       "nav": 107856.28,
-      "benchmark": 111427.64,
+      "benchmark": 111427.79,
       "invested": 0.3881,
       "backfilled": true
     },
     {
       "date": "2026-11-09",
       "nav": 107844.23,
-      "benchmark": 112921.17,
+      "benchmark": 112921.15,
       "invested": 0.591,
       "backfilled": true
     },
     {
       "date": "2026-11-10",
       "nav": 106512.78,
-      "benchmark": 112754.93,
+      "benchmark": 112754.91,
       "invested": 0.5859,
       "backfilled": true
     },
     {
       "date": "2026-11-11",
       "nav": 108105.26,
-      "benchmark": 113102.29,
+      "benchmark": 113102.34,
       "invested": 0.592,
       "backfilled": true
     },
     {
       "date": "2026-11-12",
       "nav": 107856.5,
-      "benchmark": 113210.21,
+      "benchmark": 113210.28,
       "invested": 0.591,
       "backfilled": true
     },
     {
       "date": "2026-11-13",
       "nav": 105798.14,
-      "benchmark": 113548.66,
+      "benchmark": 113548.65,
       "invested": 0.5831,
       "backfilled": true
     },
     {
       "date": "2026-11-16",
       "nav": 103911.72,
-      "benchmark": 112609.99,
+      "benchmark": 112610.05,
       "invested": 0.5755,
       "backfilled": true
     },
     {
       "date": "2026-11-17",
       "nav": 103723.03,
-      "benchmark": 111253.25,
+      "benchmark": 111253.35,
       "invested": 0.5747,
       "backfilled": true
     },
     {
       "date": "2026-11-18",
       "nav": 103816.12,
-      "benchmark": 109991.9,
+      "benchmark": 109992.02,
       "invested": 0.5751,
       "backfilled": true
     },
     {
       "date": "2026-11-19",
       "nav": 100745.84,
-      "benchmark": 107857.44,
+      "benchmark": 107857.66,
       "invested": 0.768,
       "backfilled": true
     },
     {
       "date": "2026-11-20",
       "nav": 97426.85,
-      "benchmark": 106619.22,
+      "benchmark": 106619.63,
       "invested": 0.7601,
       "backfilled": true
     },
     {
       "date": "2026-11-23",
       "nav": 104477.83,
-      "benchmark": 109076.83,
+      "benchmark": 109077.05,
       "invested": 0.7763,
       "backfilled": true
     },
     {
       "date": "2026-11-24",
       "nav": 102815.36,
-      "benchmark": 109759.66,
+      "benchmark": 109759.92,
       "invested": 0.7726,
       "backfilled": true
     },
     {
       "date": "2026-11-25",
       "nav": 101983.67,
-      "benchmark": 109773.02,
+      "benchmark": 109773.17,
       "invested": 0.7708,
       "backfilled": true
     },
     {
       "date": "2026-11-27",
       "nav": 103211.96,
-      "benchmark": 110976.69,
+      "benchmark": 110976.74,
       "invested": 0.7735,
       "backfilled": true
     },
     {
       "date": "2026-11-30",
       "nav": 105319.99,
-      "benchmark": 110862.73,
+      "benchmark": 110862.76,
       "invested": 0.778,
       "backfilled": true
     },
     {
       "date": "2026-12-01",
       "nav": 106348.62,
-      "benchmark": 110787.36,
+      "benchmark": 110787.31,
       "invested": 0.5888,
       "backfilled": true
     },
     {
       "date": "2026-12-02",
       "nav": 105909.09,
-      "benchmark": 111186.02,
+      "benchmark": 111185.97,
       "invested": 0.3684,
       "backfilled": false
     },
     {
       "date": "2026-12-03",
       "nav": 106224.09,
-      "benchmark": 111014.07,
+      "benchmark": 111014.13,
       "invested": 0.3703,
       "backfilled": false
     },
     {
       "date": "2026-12-04",
       "nav": 104776.86,
-      "benchmark": 110589.91,
+      "benchmark": 110589.98,
       "invested": 0.3616,
       "backfilled": true
     },
     {
       "date": "2026-12-07",
       "nav": 103663.55,
-      "benchmark": 110712.4,
+      "benchmark": 110712.33,
       "invested": 0.5578,
       "backfilled": true
     },
     {
       "date": "2026-12-08",
       "nav": 104561.44,
-      "benchmark": 111554.46,
+      "benchmark": 111554.34,
       "invested": 0.5616,
       "backfilled": true
     },
     {
       "date": "2026-12-09",
       "nav": 104043.79,
-      "benchmark": 111352.15,
+      "benchmark": 111352.08,
       "invested": 0.6119,
       "backfilled": true
     },
     {
       "date": "2026-12-10",
       "nav": 101321.26,
-      "benchmark": 108848.66,
+      "benchmark": 108848.6,
       "invested": 0.6015,
       "backfilled": true
     },
     {
       "date": "2026-12-11",
       "nav": 101303.61,
-      "benchmark": 108367.81,
+      "benchmark": 108367.55,
       "invested": 0.6014,
       "backfilled": true
+    },
+    {
+      "date": "2026-12-14",
+      "nav": 100024.65,
+      "benchmark": 107586.05,
+      "invested": 0.5963,
+      "backfilled": true
+    },
+    {
+      "date": "2026-12-15",
+      "nav": 99324.83,
+      "benchmark": 106703.57,
+      "invested": 0.9998,
+      "backfilled": false
     }
   ],
   "live_since": "2026-08-24",
-  "backfilled_sessions": 201
+  "backfilled_sessions": 202
 }
