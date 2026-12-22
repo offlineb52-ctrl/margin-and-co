@@ -622,5 +622,31 @@
     "reason": "Opening position \u2014 RSI 29.4 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
     "signal_value": 29.4,
     "backfilled": false
+  },
+  {
+    "decided_on": "2026-12-17",
+    "filled_on": "2026-12-18",
+    "ticker": "NVDA",
+    "side": "SELL",
+    "shares": 35,
+    "price": 137.69,
+    "gross": 4819.15,
+    "cost": 3.86,
+    "reason": "Trimming back to target weight \u2014 RSI 43.9 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 43.9,
+    "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-17",
+    "filled_on": "2026-12-18",
+    "ticker": "XOM",
+    "side": "BUY",
+    "shares": 31,
+    "price": 152.09,
+    "gross": 4714.79,
+    "cost": 3.77,
+    "reason": "Topping up to target weight \u2014 RSI 33.6 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 33.63,
+    "backfilled": true
   }
 ]

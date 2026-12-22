@@ -1,18 +1,10 @@
 [
   {
-    "decided_on": "2026-12-17",
-    "ticker": "NVDA",
-    "side": "SELL",
-    "shares": 35,
-    "reason": "Trimming back to target weight \u2014 RSI 43.9 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
-    "signal_value": 43.9
-  },
-  {
-    "decided_on": "2026-12-17",
+    "decided_on": "2026-12-21",
     "ticker": "XOM",
     "side": "BUY",
-    "shares": 63,
-    "reason": "Topping up to target weight \u2014 RSI 33.6 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
-    "signal_value": 33.63
+    "shares": 31,
+    "reason": "Topping up to target weight \u2014 RSI 45.0 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 45.04
   }
 ]
