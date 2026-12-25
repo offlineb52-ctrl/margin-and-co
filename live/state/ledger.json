@@ -648,5 +648,31 @@
     "reason": "Topping up to target weight \u2014 RSI 33.6 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
     "signal_value": 33.63,
     "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-22",
+    "filled_on": "2026-12-23",
+    "ticker": "CVX",
+    "side": "SELL",
+    "shares": 84,
+    "price": 206.79,
+    "gross": 17370.36,
+    "cost": 13.9,
+    "reason": "Closing position \u2014 RSI 51.9 \u2014 no oversold signal",
+    "signal_value": 51.92,
+    "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-22",
+    "filled_on": "2026-12-23",
+    "ticker": "XOM",
+    "side": "BUY",
+    "shares": 51,
+    "price": 157.82,
+    "gross": 8048.82,
+    "cost": 6.44,
+    "reason": "Topping up to target weight \u2014 RSI 49.8 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
+    "signal_value": 49.75,
+    "backfilled": true
   }
 ]
