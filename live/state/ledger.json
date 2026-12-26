@@ -674,5 +674,18 @@
     "reason": "Topping up to target weight \u2014 RSI 49.8 \u2014 below 30 or holding since it was; waiting for a recovery through 50",
     "signal_value": 49.75,
     "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-23",
+    "filled_on": "2026-12-24",
+    "ticker": "XOM",
+    "side": "SELL",
+    "shares": 134,
+    "price": 159.52,
+    "gross": 21375.68,
+    "cost": 17.1,
+    "reason": "Closing position \u2014 RSI 50.6 \u2014 no oversold signal",
+    "signal_value": 50.59,
+    "backfilled": true
   }
 ]

@@ -2341,5 +2341,16 @@
     "live_signals": 4,
     "orders_committed": 1,
     "backfilled": true
+  },
+  {
+    "date": "2026-12-24",
+    "nav": 108227.71,
+    "cash": 30777.5,
+    "market_value": 77450.21,
+    "positions": 4,
+    "invested_pct": 0.7156,
+    "live_signals": 4,
+    "orders_committed": 0,
+    "backfilled": true
   }
 ]

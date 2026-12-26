@@ -1,10 +1,1 @@
-[
-  {
-    "decided_on": "2026-12-23",
-    "ticker": "XOM",
-    "side": "SELL",
-    "shares": 134,
-    "reason": "Closing position \u2014 RSI 50.6 \u2014 no oversold signal",
-    "signal_value": 50.59
-  }
-]
+[]
