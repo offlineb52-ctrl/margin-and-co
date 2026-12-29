@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "decided_on": "2026-12-28",
+    "ticker": "UNH",
+    "side": "SELL",
+    "shares": 59,
+    "reason": "Closing position \u2014 RSI 50.2 \u2014 no oversold signal",
+    "signal_value": 50.22
+  }
+]
