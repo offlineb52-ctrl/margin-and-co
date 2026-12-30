@@ -687,5 +687,18 @@
     "reason": "Closing position \u2014 RSI 50.6 \u2014 no oversold signal",
     "signal_value": 50.59,
     "backfilled": true
+  },
+  {
+    "decided_on": "2026-12-28",
+    "filled_on": "2026-12-29",
+    "ticker": "UNH",
+    "side": "SELL",
+    "shares": 59,
+    "price": 355.39,
+    "gross": 20968.01,
+    "cost": 16.77,
+    "reason": "Closing position \u2014 RSI 50.2 \u2014 no oversold signal",
+    "signal_value": 50.22,
+    "backfilled": true
   }
 ]
